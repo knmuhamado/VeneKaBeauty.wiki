@@ -34,5 +34,8 @@ At the same time, it helps manage products and services in an organized way, mak
 
 # 4. Architecture Diagram 
 
-<img width="1359" height="855" alt="image" src="https://github.com/user-attachments/assets/dd05fd13-35aa-4e55-9a7a-8b01c0ea03a5" />
+<img width="1381" height="859" alt="image" src="https://github.com/user-attachments/assets/f2dc316f-966c-47c0-a174-00260ebd87f1" />
+
+<img width="1279" height="870" alt="image" src="https://github.com/user-attachments/assets/b1219443-442c-40ee-b52c-c6a44f00deeb" />
+
 
