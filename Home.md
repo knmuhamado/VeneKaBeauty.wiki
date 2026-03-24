@@ -13,11 +13,11 @@ This application...
 ---
 
 ## Related Links
-- [Deliverable](https://example.com/deliverable)  
-- [Programming Style Guide](https://example.com/style-guide)  
-- [Programming Rules](https://example.com/rules)  
-- [Interesting Functionalities](https://example.com/functionalities)  
-- [Screenshots](https://example.com/screenshots)
+- [Deliverable](https://github.com/knmuhamado/VeneKaBeauty/wiki/Deliverable)  
+- [Programming Style Guide](https://github.com/knmuhamado/VeneKaBeauty/wiki/Programing-Style-Guide)  
+- [Programming Rules](https://github.com/knmuhamado/VeneKaBeauty/wiki/Programing-Rules)  
+- [Interesting Functionalities](https://github.com/knmuhamado/VeneKaBeauty/wiki/Interesting-Functionalities)  
+- [Screenshots](https://github.com/knmuhamado/VeneKaBeauty/wiki/Screenshots)
 
 ---
 
