@@ -1,5 +1,8 @@
 # Application Description
-This application...
+
+This web application provides beauty and personal care products for all types of customers, focusing on areas such as hair, face, and skin.
+
+It also offers services including hairdressing, nail and eyebrow grooming, and facial treatments, enabling users to discover available options and place orders with ease.
 
 ---
 
