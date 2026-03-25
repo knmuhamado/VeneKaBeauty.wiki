@@ -18,3 +18,22 @@ The functionality starts in the controller, specifically at the point where the 
 If a search term is provided, the system applies a name filter using a query scope. If category filters are selected, it applies a category filter. These filters can be used independently or combined.  
 
 The final result is retrieved and sent to the view along with the selected filters and category data. A service is used to prepare category information with selection state, ensuring proper separation of responsibilities.
+
+### 2. Product-Specific Review Filtering
+
+This functionality allows users to view reviews associated with a specific product.
+
+**Starting Point:**  
+app/Http/Controllers/ReviewController.php — line 38  
+
+**Related Files:**  
+- app/Models/Review.php  
+- app/Models/Product.php  
+- resources/views/reviews/index.blade.php  
+
+**Description:**  
+The functionality starts in the controller when a product ID is received as a parameter. The system retrieves the corresponding product and then queries all reviews associated with that product.  
+
+The reviews are filtered using the product ID and loaded יחד with their related product and user information. The filtered results are then sent to the view, where users can see only the reviews that belong to the selected product.  
+
+This functionality improves user experience by allowing focused navigation and better access to relevant feedback for each product.
