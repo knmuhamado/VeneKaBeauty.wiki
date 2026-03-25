@@ -63,3 +63,36 @@ Using Eloquent, the system performs an aggregation (e.g., `AVG(score)`) grouped 
 After sorting, only the top 5 products are selected. These results are sent to the view, where they are displayed to the user as the highest-rated products.
 
 This functionality enhances user experience by highlighting the best-rated products, helping users make better decisions and quickly identify popular or highly recommended items.
+
+
+
+### 4. Order PDF Download
+
+This functionality allows users to download a PDF file containing the details of a specific order.
+
+**Starting Point:**
+
+app/Http/Controllers/OrderController.php — método `pdf($id)`
+
+**Related Files:**
+
+- routes/web.php — ruta `order.pdf`  
+- app/Http/Controllers/OrderController.php 
+- app/Interfaces/PdfGenerator.php 
+- app/Services/OrderPdfService.php 
+- app/Providers/PdfServiceProvider.php 
+- config/providers.php
+- resources/views/orders/show.blade.php 
+- resources/views/orders/pdf.blade.php
+
+**Description:**
+
+The functionality starts when the user clicks the "Download PDF" button in the order detail view. This action triggers a request to a specific route that includes the order ID as a parameter.
+
+The request is handled in the controller, where the system retrieves the corresponding order from the database. Then, using dependency injection, the controller calls a PDF generation service defined through an interface (`PdfGenerator`).
+
+The concrete implementation of this interface (`OrderPdfService`) uses the DomPDF library to generate the PDF. It loads a Blade view (`orders.pdf`) containing the order information and renders it as a PDF document.
+
+Once generated, the PDF is returned as a response with the appropriate headers (`application/pdf`), allowing the browser to display or download the file.
+
+This functionality follows the Dependency Inversion Principle by decoupling the controller from the PDF generation logic, improving maintainability and scalability of the system.
