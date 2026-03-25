@@ -1,17 +1,17 @@
 # Development Standards
 
 ## Table of Contents
-1. Naming and Typing Conventions  
-2. Routes  
-3. Controllers  
-4. Models  
-5. Views (Blade)  
-6. Database and Migrations  
-7. Translations  
-8. Services, and Interfaces 
-9. General Programming Rules  
-10. Security and Error Handling  
-11. Code Quality and Structure  
+1. [Naming and Typing Conventions](#1-naming-and-typing-conventions)  
+2. [Routes](#2-routes)  
+3. [Controllers](#3-controllers)  
+4. [Models](#4-models)  
+5. [Views (Blade)](#5-views-blade)  
+6. [Database and Migrations](#6-database-and-migrations)  
+7. [Translations](#7-translations)  
+8. [Services, and Interfaces](#8-services-and-interfaces)  
+9. [General Programming Rules](#9-general-programming-rules)  
+10. [Security and Error Handling](#10-security-and-error-handling)  
+11. [Code Quality and Structure](#11-code-quality-and-structure)  
 
 ---
 
