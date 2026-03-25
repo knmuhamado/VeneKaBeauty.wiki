@@ -37,3 +37,27 @@ The functionality starts in the controller when a product ID is received as a pa
 The reviews are filtered using the product ID and loaded יחד with their related product and user information. The filtered results are then sent to the view, where users can see only the reviews that belong to the selected product.  
 
 This functionality improves user experience by allowing focused navigation and better access to relevant feedback for each product.
+
+
+### 3. Top 5 Highest-Rated Products
+
+This functionality allows users to view the top 5 products with the highest average rating based on user reviews.
+
+**Starting Point:**
+
+app/Http/Controllers/ProductController.php — (método donde calculas el top, ej: topRated() o dentro de index)
+
+Related Files:
+app/Models/Product.php — relación con reviews
+app/Models/Review.php — datos de calificación
+app/Http/Controllers/ProductController.php — lógica de consulta
+resources/views/product/index.blade.php — visualización del top 5
+Description:
+
+The functionality starts in the controller, where the system calculates the average rating for each product based on its associated reviews.
+
+Using Eloquent, the system performs an aggregation (e.g., AVG(score)) grouped by product, allowing it to determine which products have the highest ratings. The products are then ordered in descending order based on their average score.
+
+After sorting, only the top 5 products are selected. These results are sent to the view, where they are displayed to the user as the highest-rated products.
+
+This functionality enhances user experience by highlighting the best-rated products, helping users make better decisions and quickly identify popular or highly recommended items.
