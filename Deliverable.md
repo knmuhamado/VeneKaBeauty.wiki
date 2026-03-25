@@ -29,8 +29,7 @@ This proposal offers a single platform where users can easily find, explore, and
 At the same time, it helps manage products and services in an organized way, making it easier to maintain the system, update content, and support future growth of the platform.  
 
 # 3. Class Diagram
-<img width="1066" height="860" alt="image" src="https://github.com/user-attachments/assets/c6ba550e-0853-4607-a9c2-cbf1d38ca7d5" />
-
+<img width="1064" height="868" alt="image" src="https://github.com/user-attachments/assets/cbd9af16-aa45-4fa3-9677-b49ff8f90e44" />
 
 # 4. Architecture Diagram 
 
