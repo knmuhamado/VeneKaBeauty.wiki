@@ -7,6 +7,8 @@ Laravel Pint is an automated code style fixer for PHP that enforces a consistent
 
 ### Usage
 
+Laravel Pint must be executed from the root directory of the project.
+
 Before committing or submitting any code, all files must be formatted using Laravel Pint with the following command:
 
 ```bash
