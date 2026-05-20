@@ -33,6 +33,6 @@ Para visualizar el Diagrama de Clases acceda a este enlace: https://lucid.app/lu
 
 
 # 4. Architecture Diagram 
-Pata visualizar el Diagrama de Arquitectura acceda a este enlace: https://lucid.app/lucidchart/bf73fe4c-573e-4c90-8ae4-9c8ad5518468/edit?invitationId=inv_027dbfd0-84af-44ca-ad9a-e35e307cde0f&page=0_0#
+Para visualizar el Diagrama de Arquitectura acceda a este enlace: https://lucid.app/lucidchart/bf73fe4c-573e-4c90-8ae4-9c8ad5518468/edit?viewport_loc=-5223%2C178%2C6525%2C3642%2C0_0&invitationId=inv_027dbfd0-84af-44ca-ad9a-e35e307cde0f
 
 
