@@ -29,10 +29,10 @@ This proposal offers a single platform where users can easily find, explore, and
 At the same time, it helps manage products and services in an organized way, making it easier to maintain the system, update content, and support future growth of the platform.  
 
 # 3. Class Diagram
-Para visualizar el diagrama de clases acceda a este enlace: https://lucid.app/lucidchart/29dddbfb-3088-4937-b9f7-4746fd900b57/edit?viewport_loc=186%2C-408%2C1540%2C2202%2CHWEp-vi-RSFO&invitationId=inv_4628a2a4-4775-4be2-9de7-ed5ec8d82a89
+Para visualizar el Diagrama de Clases acceda a este enlace: https://lucid.app/lucidchart/29dddbfb-3088-4937-b9f7-4746fd900b57/edit?viewport_loc=186%2C-408%2C1540%2C2202%2CHWEp-vi-RSFO&invitationId=inv_4628a2a4-4775-4be2-9de7-ed5ec8d82a89
 
 
 # 4. Architecture Diagram 
-Pata visualizar el diagrama de arquitectura acceda a este enlace: https://lucid.app/lucidchart/bf73fe4c-573e-4c90-8ae4-9c8ad5518468/edit?invitationId=inv_027dbfd0-84af-44ca-ad9a-e35e307cde0f&page=0_0#
+Pata visualizar el Diagrama de Arquitectura acceda a este enlace: https://lucid.app/lucidchart/bf73fe4c-573e-4c90-8ae4-9c8ad5518468/edit?invitationId=inv_027dbfd0-84af-44ca-ad9a-e35e307cde0f&page=0_0#
 
 
